@@ -22,7 +22,7 @@ Members of an enabled team see their teammates outlined in a bright glow from an
 | | Minecraft 26.1.x | Minecraft 26.2 | Minecraft 26.3 | Minecraft 26.4 |
 |---|---|---|---|---|
 | Fabric Loader | ≥ 0.18.4 | ≥ 0.18.4 | ≥ 0.19.3 | ≥ 0.20.0 |
-| Fabric API | ≥ 0.155.3+26.1.2 | ≥ 0.157.0+26.2 | ≥ 0.160.5+26.3 | ≥ 0.169.1+26.4 |
+| Fabric API | ≥ 0.155.3+26.1.2 | ≥ 0.157.0+26.2 | ≥ 0.160.5+26.3 | ≥ 0.169.2+26.4 |
 
 Each Loader version is the minimum that version's Fabric API build requires; all targets compile for Java 25.
 
